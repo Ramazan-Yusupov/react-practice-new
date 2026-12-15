@@ -18,7 +18,7 @@ const fetchUsers = async (): Promise<User[]> => {
   return res.json();
 };
 
-export function ReactQuery() {
+export function Query() {
   const [search, setSearch] = useState('');
 
   const { data, isPending, isError } = useQuery({
