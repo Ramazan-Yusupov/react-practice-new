@@ -1,26 +1,64 @@
-import { Card, CodeBlock } from '@/shared/ui';
-
-const code = [
-  {
-    id: 1,
-    codeL: 'tsx',
-    badge: 'users',
-    title: 'Home.tsx',
-  },
-  {
-    id: 2,
-    codeL: 'tsx',
-    badge: 'admin',
-    title: 'Page.tsx',
-  },
-];
+import { ParallaxImage } from './ParallaxImage';
 
 export function Home() {
   return (
-    <Card title="List" border="2px" maxWidth="2xl">
-      {code.map((item) => (
-        <CodeBlock key={item.id} title={item.title} badge={item.badge} codeL={item.codeL} />
-      ))}
-    </Card>
+    <div className="flex-center flex-wrap *:w-120 *:h-full *:m-10">
+      <ParallaxImage
+        src="/image1.png"
+        alt="Пример фотографии"
+        focusBlur="0.4"
+        focusBlurOn="hover"
+        smoothing="0"
+        idle="sway"
+      />
+      <ParallaxImage
+        src="/image2.png"
+        alt="Пример фотографии"
+        focusBlur="0.4"
+        focusBlurOn="hover"
+        smoothing="200"
+        idle="sway"
+      />
+      <ParallaxImage
+        src="/image3.png"
+        alt="Пример фотографии"
+        focusBlur="0.4"
+        focusBlurOn="hover"
+        smoothing="100"
+        idle="sway"
+      />
+      <ParallaxImage
+        src="/image4.png"
+        alt="Пример фотографии"
+        focusBlur="0.4"
+        focusBlurOn="hover"
+        smoothing="100"
+        idle="sway"
+      />
+      <ParallaxImage
+        src="/image5.png"
+        alt="Пример фотографии"
+        focusBlur="0.4"
+        focusBlurOn="hover"
+        smoothing="100"
+        idle="sway"
+      />
+      <ParallaxImage
+        src="/image6.png"
+        alt="Пример фотографии"
+        focusBlur="0.4"
+        focusBlurOn="hover"
+        smoothing="100"
+        idle="sway"
+      />
+      <ParallaxImage
+        src="/image7.png"
+        alt="Пример фотографии"
+        focusBlur="0.4"
+        focusBlurOn="hover"
+        smoothing="100"
+        idle="sway"
+      />
+    </div>
   );
 }

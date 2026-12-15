@@ -1,14 +1,17 @@
 // vite.config.ts
-import { defineConfig } from "vite";
-import react from "@vitejs/plugin-react";
-import tailwindcss from "@tailwindcss/vite";
+import { defineConfig } from 'vite';
+import react from '@vitejs/plugin-react';
+import tailwindcss from '@tailwindcss/vite';
 
 export default defineConfig({
   server: {
-    proxy: { "/api": "http://localhost:4000" },
+    proxy: { '/api': 'http://localhost:4000' },
   },
   plugins: [react(), tailwindcss()],
   resolve: {
     tsconfigPaths: true,
+  },
+  optimizeDeps: {
+    exclude: ['img-auto-parallax', 'onnxruntime-web'],
   },
 });
