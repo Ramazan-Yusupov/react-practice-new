@@ -12,7 +12,7 @@ export function App() {
       <Routes>
         <Route path={PAGES.HOME} element={<Home />} />
         <Route path={PAGES.JSPAGE} element={<JSPage />} />
-        <Route path={PAGES.REACT_QUERY} element={<Query />} />
+        <Route path={PAGES.TANSTACK_QUERY} element={<Query />} />
         <Route path={PAGES.TYPESCRIPT_PAGE} element={<TypeScriptPage />} />
       </Routes>
     </Layout>

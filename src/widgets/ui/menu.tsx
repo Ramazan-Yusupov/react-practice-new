@@ -11,7 +11,7 @@ export interface IMenuBar {
 
 export const MENU: IMenuBar[] = [
   { title: 'Home', href: PAGES.HOME, icon: <AiFillHome size={22} /> },
-  { title: 'React Query', href: PAGES.REACT_QUERY, icon: <FaReact size={22} /> },
+  { title: 'Tanstack', href: PAGES.TANSTACK_QUERY, icon: <FaReact size={22} /> },
   {
     title: 'TypeScript',
     href: PAGES.TYPESCRIPT_PAGE,
